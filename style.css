@@ -1,0 +1,49 @@
+body {
+    font-family: "Noto Sans Bengali", sans-serif;
+    background: #f2f4f7;
+    padding: 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+h2, .subtitle {
+    text-align: center;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+thead {
+    background: #0b2c4d;
+    color: #fff;
+}
+
+.sehri { color: #1b8a3c; font-weight: bold; }
+.iftar { color: #d35400; font-weight: bold; }
+
+.note {
+    margin-top: 10px;
+    padding: 10px;
+    background: #fff3cd;
+    font-size: 13px;
+}
+
